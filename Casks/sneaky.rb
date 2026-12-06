@@ -1,8 +1,8 @@
 cask "sneaky" do
   arch arm: "arm64"
 
-  version "0.5.22"
-  sha256 "342cef16fee48675cc762b79550198d4170ab4c0f7f22cfe040c3e265e3ae750"
+  version "0.5.23"
+  sha256 "bc7e31f7cd3d3f7f53bf52516eced546109616c13fa419e015387f017ddb2cb1"
 
   url "https://github.com/anymorph-ai/sneaky-releases/releases/download/v#{version}/Sneaky-#{version}-darwin-#{arch}.dmg"
   name "Sneaky"
@@ -17,7 +17,7 @@ cask "sneaky" do
 
   postflight do
     system_command "#{appdir}/Sneaky.app/Contents/Resources/bin/sneaky",
-                   args: ["install", "browser", "--if-outdated"],
+                   args: ["install", "all", "--if-outdated"],
                    must_succeed: false
   end
 
