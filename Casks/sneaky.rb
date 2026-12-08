@@ -1,8 +1,8 @@
 cask "sneaky" do
   arch arm: "arm64"
 
-  version "0.5.29"
-  sha256 "3e686d7479b1a91786361edd11bf8e3460d0d56224a54c1697ff31c0121937f1"
+  version "0.5.30"
+  sha256 "f2604492e9d22376711cad7c20f5696703a219a20605b3341af821c6e7c0ab4d"
 
   url "https://github.com/anymorph-ai/sneaky-releases/releases/download/v#{version}/Sneaky-#{version}-darwin-#{arch}.dmg"
   name "Sneaky"
